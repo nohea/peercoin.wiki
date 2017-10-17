@@ -26,6 +26,8 @@ MXE [mxe.cc](http://mxe.cc) is a cross-compilation environment for various platf
 
 ### Manually download separate dependencies and install under the MXE environment
 
+Do not install the latest 'db' package via MXE. Install the db 4.8 version specifically, to maintain compatibility of the wallet.dat files. 
+
 	cd /opt
 	sudo mkdir mxe-deps
 	sudo chown myusername:myusername mxe-deps
