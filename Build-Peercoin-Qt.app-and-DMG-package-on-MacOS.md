@@ -38,4 +38,4 @@ Note: the Homebrew-installed library version numbers will have to be altered to 
 ## Package into a DMG file
     ./contrib/macdeploy/macdeployqtplus Peercoin-Qt.app -add-qt-tr da,de,es,hu,ru,uk,zh_CN,zh_TW -dmg -fancy ./contrib/macdeploy/fancy.plist -verbose 2
 
-This creates Peercon-Qt.dmg 
+This creates Peercoin-Qt.dmg 
