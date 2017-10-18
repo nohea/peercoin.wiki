@@ -13,7 +13,7 @@ Building on MacOS (formerly OS X) requires Xcode and Homebrew.
 
 ## dependencies
 
-    brew install automake berkeley-db4 libtool boost --c++11 miniupnpc openssl pkg-config protobuf qt libevent librsvg
+    brew install automake berkeley-db4 libtool boost --c++11 miniupnpc openssl pkg-config protobuf qt libevent librsvg 
 
 ## QR Code support
 
@@ -32,18 +32,7 @@ Note: the Homebrew-installed library version numbers will have to be altered to 
 	make clean
 	make distclean
 
-	qmake "OPENSSL_INCLUDE_PATH=/usr/local/Cellar/openssl/1.0.2l/include" \ 
-		"OPENSSL_LIB_PATH=/usr/local/Cellar/openssl/1.0.2l/lib" \ 
-		"BDB_INCLUDE_PATH=/usr/local/opt/berkeley-db@4/include" \ 
-		"BDB_LIB_PATH=/usr/local/opt/berkeley-db@4/lib" \ 
-		"MINIUPNPC_INCLUDE_PATH=/usr/local/Cellar/miniupnpc/2.0.20170509/include" \ 
-		"MINIUPNPC_LIB_PATH=/usr/local/Cellar/miniupnpc/2.0.20170509/lib" \ 
-		"QMAKE_CXXFLAGS=-std=c++11 -DBOOST_NO_CXX11_SCOPED_ENUMS" \ 
-		"QRENCODE_LIB_PATH=/usr/local/Cellar/qrencode/3.4.4/lib" \ 
-		"QRENCODE_INCLUDE_PATH=/usr/local/Cellar/qrencode/3.4.4/include" \ 
-		"USE_UPNP=0" \ 
-		"USE_QRCODE=1" \ 
-		bitcoin-qt.pro
+	qmake "BOOST_INCLUDE_PATH=/usr/local/Cellar/boost/1.64.0_1/include" "BOOST_LIB_PATH=/usr/local/Cellar/boost/1.64.0_1/lib" "OPENSSL_INCLUDE_PATH=/usr/local/Cellar/openssl/1.0.2l/include" "OPENSSL_LIB_PATH=/usr/local/Cellar/openssl/1.0.2l/lib" "BDB_INCLUDE_PATH=/usr/local/opt/berkeley-db@4/include" "BDB_LIB_PATH=/usr/local/opt/berkeley-db@4/lib" 	"MINIUPNPC_INCLUDE_PATH=/usr/local/Cellar/miniupnpc/2.0.20170509/include" "MINIUPNPC_LIB_PATH=/usr/local/Cellar/miniupnpc/2.0.20170509/lib" "QMAKE_CXXFLAGS=-std=c++11 -DBOOST_NO_CXX11_SCOPED_ENUMS" "QRENCODE_LIB_PATH=/usr/local/Cellar/qrencode/3.4.4/lib" "QRENCODE_INCLUDE_PATH=/usr/local/Cellar/qrencode/3.4.4/include" "USE_UPNP=0" "USE_QRCODE=1" bitcoin-qt.pro
 	make
 
 ## Package into a DMG file
