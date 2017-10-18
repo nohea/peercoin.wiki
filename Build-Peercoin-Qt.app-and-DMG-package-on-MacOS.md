@@ -1,5 +1,3 @@
-# Build Peercoin-Qt.app and DMG package on MacOS
-
 Building on MacOS (formerly OS X) requires Xcode and Homebrew.
 (Tested on Mac OS Sierra)
 
