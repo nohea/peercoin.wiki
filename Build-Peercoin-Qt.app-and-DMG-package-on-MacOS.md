@@ -32,9 +32,6 @@ Note: the Homebrew-installed library version numbers will have to be altered to 
 	make clean
 	make distclean
 
-	make clean
-	make distclean
-
 	qmake "OPENSSL_INCLUDE_PATH=/usr/local/Cellar/openssl/1.0.2l/include" \ 
 		"OPENSSL_LIB_PATH=/usr/local/Cellar/openssl/1.0.2l/lib" \ 
 		"BDB_INCLUDE_PATH=/usr/local/opt/berkeley-db@4/include" \ 
