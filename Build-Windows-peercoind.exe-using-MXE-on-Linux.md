@@ -1,4 +1,3 @@
-# Build Windows peercoind.exe using MXE on Linux
 Tested on Ubuntu 14.04 LTS and 16.04 LTS
 
 ## Install required packages
