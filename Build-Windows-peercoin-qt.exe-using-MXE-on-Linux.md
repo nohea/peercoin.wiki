@@ -1,4 +1,4 @@
-Tested on Ubuntu 14.04 LTS
+Tested on Ubuntu 14.04 LTS, Ubuntu 16.04 LTS
 
 This is for building the Peercoin graphical UI executable for Microsoft Windows operating systems, on Linux. 
 
