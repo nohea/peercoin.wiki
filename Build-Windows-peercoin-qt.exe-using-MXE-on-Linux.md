@@ -24,11 +24,9 @@ MXE [mxe.cc](http://mxe.cc) is a cross-compilation environment for various platf
     make openssl
     make miniupnpc
     make pthreads
-    make qt
+    make qt5
 
 Note: if you have the error "virtual memory exhausted: Cannot allocate memory" during `make boost`, you need more virtual memory. If you only have 1GB RAM configured, create a 2GB swapfile using dd and mkswap, and do "swapon swapfilename", try again. 
-
-The MXE qt is QT 5.
 
 #### Manually download separate dependencies and install under the MXE environment
 
