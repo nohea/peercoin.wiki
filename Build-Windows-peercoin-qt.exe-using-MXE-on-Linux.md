@@ -1,6 +1,4 @@
-# Build Windows peercoin-qt.exe using MXE on Linux
-
-Tested on Ubuntu 14.04 LTS and 16.04 LTS
+Tested on Ubuntu 14.04 LTS
 
 This is for building the Peercoin graphical UI executable for Microsoft Windows operating systems, on Linux. 
 
