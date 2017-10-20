@@ -71,6 +71,8 @@ libqrencode will be built in your mxe installation, and you may pass the `"USE_Q
 
     git checkout develop
 
+or checkout the relevant `v0.6.0ppc.rc*` branch. 
+
 The Makefile's `make clean` created by qmake doesn't correctly clean up the src/leveldb/ subdirectory. So on repeated builds you may have to execute this manually:
 
     cd src/leveldb/
