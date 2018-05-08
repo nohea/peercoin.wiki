@@ -15,6 +15,8 @@ Building on MacOS (formerly OS X) requires Xcode and Homebrew.
 
     brew install automake berkeley-db4 libtool boost --c++11 miniupnpc openssl pkg-config protobuf qt libevent librsvg 
 
+Note: berkeley-db4 installs the 4.8.x version, which is for the standard bitcoin wallet.dat format. 
+
 ## QR Code support
 
     brew install qrencode
