@@ -27,6 +27,11 @@ qt5 expects its bin tools in the PATH
     echo 'export PATH="/usr/local/opt/qt/bin:$PATH"' >> ~/.bash_profile
     . ~/.bash_profile
 
+## get Peercoin source code from github
+
+    git clone https://github.com/peercoin/peercoin.git
+    cd peercoin
+
 ## Build Peercoin-Qt using qmake / make
 
 Note: the Homebrew-installed library version numbers will have to be altered to match what is installed on your system. 
